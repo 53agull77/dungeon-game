@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c67e6b4d-5838-44a3-9f1b-7721eb6c4aa4" name="Changes" comment="Fixed a bug where the hero was not properly initialized, causing a null pointer exception when attempting to move the hero. Also optimized loading of the default block image in GameView.java." />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;arandomseagull&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/COMP301-S25/dungeon-the-sequel-arandomseagull.git&quot;,
+    &quot;accountId&quot;: &quot;722d33d1-bce0-4d18-ba29-e0be0bcb239a&quot;
+  }
+}</component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2wMl7HqaYvkN2cvtEjDoIyIITdV" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;Maven.a08-dungeon [org.openjfx:javafx-maven-plugin:0.0.5:run].executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/lette/IdeaProjects/a08-dungeon-crawler-arandomseagull&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\lette\IdeaProjects\dungeon-the-sequel-arandomseagull\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c67e6b4d-5838-44a3-9f1b-7721eb6c4aa4" name="Changes" comment="" />
+      <created>1745859155158</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1745859155158</updated>
+    </task>
+    <task id="LOCAL-00001" summary="Transfered all files from Part 1, and created dungeon.css file. Also started on novice and adept parts.">
+      <option name="closed" value="true" />
+      <created>1745892350684</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1745892350684</updated>
+    </task>
+    <task id="LOCAL-00002" summary="Adding changes to the files and moving dungeon.css.">
+      <option name="closed" value="true" />
+      <created>1745900158645</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1745900158645</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Added images for all game pieces, and edited dungeon.css and other functionality in part 2 classes.">
+      <option name="closed" value="true" />
+      <created>1745902693585</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1745902693585</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Google java style guide format.">
+      <option name="closed" value="true" />
+      <created>1745902729379</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1745902729379</updated>
+    </task>
+    <task id="LOCAL-00005" summary="Fixed a bug where the hero was not properly initialized, causing a null pointer exception when attempting to move the hero. Also optimized loading of the default block image in GameView.java.">
+      <option name="closed" value="true" />
+      <created>1759166824698</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1759166824698</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
+    <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Transfered all files from Part 1, and created dungeon.css file. Also started on novice and adept parts." />
+    <MESSAGE value="Adding changes to the files and moving dungeon.css." />
+    <MESSAGE value="Added images for all game pieces, and edited dungeon.css and other functionality in part 2 classes." />
+    <MESSAGE value="Google java style guide format." />
+    <MESSAGE value="Fixed a bug where the hero was not properly initialized, causing a null pointer exception when attempting to move the hero. Also optimized loading of the default block image in GameView.java." />
+    <option name="LAST_COMMIT_MESSAGE" value="Fixed a bug where the hero was not properly initialized, causing a null pointer exception when attempting to move the hero. Also optimized loading of the default block image in GameView.java." />
+  </component>
+</project>
