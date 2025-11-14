@@ -1,0 +1,73 @@
+.root {
+  -fx-font-family: "Segoe UI", sans-serif;
+}
+
+.title-screen {
+  -fx-background-color: linear-gradient(to bottom, #222, #111);
+}
+
+.title-screen .title {
+  -fx-font-size: 48px;
+  -fx-text-fill: #FF0000; /* Red */
+  -fx-font-weight: bold;
+}
+
+.title-screen .score-label {
+  -fx-font-size: 24px;
+  -fx-text-fill: #FFFFFF; /* White */
+}
+
+.title-screen .start-button {
+  -fx-font-size: 20px;
+  -fx-padding: 10px 20px;
+  -fx-background-color: #444;
+  -fx-text-fill: #FFF;
+}
+
+.title-screen .start-button:hover {
+  -fx-background-color: #666;
+}
+
+.title-screen .credit {
+  -fx-font-size: 16px;
+  -fx-text-fill: #AAA;
+}
+
+.game-view {
+  -fx-background-color: #222222;
+}
+
+.game-view .score-label {
+  -fx-font-size: 20px;
+  -fx-text-fill: #FFD700;
+}
+.game-view .grid-pane {
+  -fx-hgap: 0;
+  -fx-vgap: 0;
+}
+
+.button {
+  -fx-font-size: 16px;
+  -fx-padding: 5px;
+}
+
+.button:hover {
+  -fx-background-color: #333;
+}
+
+.title-screen .radio-button {
+  -fx-font-size: 20px;
+  -fx-text-fill: #fff;
+  -fx-padding: 5px 10px;
+  -fx-background-color: transparent;
+}
+
+.title-screen .radio-button:selected {
+  -fx-font-weight: bold;
+  -fx-text-fill: #0ff;
+}
+
+.mode-box {
+  -fx-spacing: 5px;
+  -fx-padding: 10px;
+}
